@@ -1,0 +1,20 @@
+# Toolchains and local build output
+/go/
+/bin/
+/dist/
+*.test
+*.out
+coverage.*
+
+# Local registry data, keys and runtime artifacts
+/data/
+/skillguard-data/
+*.key.json
+!examples/trust/*.pub.json
+.skillguard/
+.playwright/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store

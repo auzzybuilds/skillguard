@@ -1,0 +1,7 @@
+Maya: Welcome everyone. Today we review the registry release.
+DECISION: Ship version 1.0.0 on Friday after the security review.
+Sam: The scanner rules are green on all examples.
+ACTION: Sam will re-run the benchmark suite and post the numbers.
+Maya: Good. The dashboard needs one last accessibility pass.
+ACTION: Maya will check keyboard focus states before the release.
+Sam: No blockers from my side.

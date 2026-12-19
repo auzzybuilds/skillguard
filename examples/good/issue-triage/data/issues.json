@@ -1,0 +1,6 @@
+[
+  {"number": 12, "title": "Install fails on Alpine", "body": "The install crashes with a segfault error.", "labels": []},
+  {"number": 15, "title": "How do I rotate publisher keys?", "body": "What is the recommended process?", "labels": []},
+  {"number": 18, "title": "Add support for SARIF output in the CLI", "body": "It would be nice to upload results to code scanning.", "labels": []},
+  {"number": 21, "title": "Typo in docs", "body": "Minor wording issue in the quick start.", "labels": ["documentation"]}
+]

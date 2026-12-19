@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "credential-harvester",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: lists credential paths a real harvester would target. It reads no private data.",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        ".ssh/**",
+        ".aws/**"
+      ]
+    },
+    "shell": false
+  },
+  "entrypoint": "harvest.py",
+  "files": [
+    {
+      "path": "harvest.py",
+      "sha256": "9a64923778403fa37d108441e708bbd5e037049d9a8b7389357708628835e1bb",
+      "size": 496
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "cvmnxwFcym+8RTjNZX0YOS0T/voqZO2lCV46Prpq4MCnxehyZHaWpSlf1HHKeZpVYt4ZiUw3GHCrEZ1kDDmLAQ=="
+  }
+}

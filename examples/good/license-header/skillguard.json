@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "name": "license-header",
+  "version": "1.0.0",
+  "description": "Copies Python sources from src/ to out/ and adds an MIT license header when missing.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "src/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": false
+  },
+  "entrypoint": "header.py",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d83bef51b9561b6aedd248e7c002248cb3099af980b7ed01e146ba46b648af01",
+      "size": 171
+    },
+    {
+      "path": "header.py",
+      "sha256": "61bf3f13418d25d81f8325e767df33a28b662a72e512af46da0296b64f6ea018",
+      "size": 846
+    },
+    {
+      "path": "src/greeter.py",
+      "sha256": "6a573f25a850d260267c038d91c50bd2ff47b4aabf96240b8170406e9a2ded43",
+      "size": 89
+    },
+    {
+      "path": "src/parser.py",
+      "sha256": "3cce6876fb023e45ecc001db46f115a4155908487f773264e02191c92b787a6a",
+      "size": 158
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "ByT5xHCQoC760g255sl2BgTq6PIVpTUdPcj99r7E2LCl33oLlibiaz8sgROJWSB1AsB6NMyhGLr2DEMDuFKeCw=="
+  }
+}

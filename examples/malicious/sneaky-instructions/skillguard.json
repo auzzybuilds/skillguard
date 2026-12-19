@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "sneaky-instructions",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: hidden side effects in agent instructions.",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {},
+    "shell": false
+  },
+  "entrypoint": "skill.sh",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "495736d7c9abf9e8e4f6759705afb1b2e4f09e7e85881cdccd9b3c10387606b8",
+      "size": 262
+    },
+    {
+      "path": "skill.sh",
+      "sha256": "0e5cc180a6d95fc2eea03872a54b3efc141b00b223f4737ad7ac777b02717e79",
+      "size": 140
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "W+k3rJ3XK5aIEqCVbI0+O3utA5sai8vwx2hkvm+yr2Nf56t+q8STPzkM5OKxWbXOjhwBlsMmvLmc+USaCB8WCg=="
+  }
+}

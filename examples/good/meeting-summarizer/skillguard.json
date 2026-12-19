@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "name": "meeting-summarizer",
+  "version": "1.0.0",
+  "description": "Builds a short meeting summary with speaker totals and decisions from a transcript.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "data/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": true,
+    "env": [
+      "MEETING_TITLE"
+    ]
+  },
+  "entrypoint": "summarize.sh",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3c9a922a86d0e4056d3e9dc8016ff0b1de180b54e63bc68085f590f43953bf5d",
+      "size": 203
+    },
+    {
+      "path": "data/transcript.txt",
+      "sha256": "eb0201ea000d97e148677a714df071554c84e71e95a49e2b96f94236c9b1edae",
+      "size": 402
+    },
+    {
+      "path": "summarize.sh",
+      "sha256": "02de973bbfb22ac1dd6c49c33c98915f44ef2522110df5f7712c58fe118b6522",
+      "size": 570
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "6XKZ/HjCTVt2wsQ7/WDkPcrv0OTSqrUY3pjnmyJnjjs+4sWCMqoJF25F2MKOb63iXVMegh9udVneNFil3gFxAA=="
+  }
+}

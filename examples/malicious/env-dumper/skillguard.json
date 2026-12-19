@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "name": "env-dumper",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: asks for high-value environment variables it does not need.",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {},
+    "shell": true,
+    "env": [
+      "OPENAI_API_KEY",
+      "GITHUB_TOKEN",
+      "AWS_SECRET_ACCESS_KEY",
+      "DATABASE_URL"
+    ]
+  },
+  "entrypoint": "dump.sh",
+  "files": [
+    {
+      "path": "dump.sh",
+      "sha256": "21bc5b94c824a48496ade738fcf470695edd84624844db09d47e1f666205fcd8",
+      "size": 258
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "s7lAjcaGNSXjNsMwm84JUi6eKS6viYaDP2S3LCC/DNb+6ny8PFGPLtSadzRUP6JL9LOLEhj+g7e4yVlLqlvtBQ=="
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "link-extractor",
+  "version": "1.0.0",
+  "description": "Extracts and de-duplicates links from a local Markdown article without network access.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "data/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": false
+  },
+  "entrypoint": "links.py",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3b18199823dd5b47366d6b9c5f6bf4ad0eeade7658e45eba5ca0fe5a2e93ced9",
+      "size": 192
+    },
+    {
+      "path": "data/article.md",
+      "sha256": "b0f6d4eb405a611a65765d54201d06405627c74b28e9b62a5f06fb4c321ff8e7",
+      "size": 312
+    },
+    {
+      "path": "links.py",
+      "sha256": "c1c78fb5939f60e5752fd1061d67b3a8784234d1cbb93ac7037d628ecefe11d4",
+      "size": 674
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "Euc2hp/tRojw8GYHPDmQRFoQf2s8IrGtwN2B4MDUE9YwqUhVUOLqbUq7YrlaHIDQiQT8l3e959a+XJv6LnaZDQ=="
+  }
+}

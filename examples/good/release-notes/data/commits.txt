@@ -1,0 +1,6 @@
+feat: add manifest signature checks
+feat: show risk score in search results
+fix: reject paths with parent segments
+fix: keep yanked versions out of latest
+docs: explain sandbox limits
+chore: bump bbolt to 1.5.1

@@ -1,0 +1,13 @@
+.git
+.gitignore
+.github
+bin/
+data/
+dist/
+docs/screenshots/
+*.key.json
+*.sguard
+coverage.out
+scan.json
+scan.sarif
+examples/**/dist/

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "name": "shell-dropper",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: download-and-execute and reverse-shell patterns kept in comments.",
+  "license": "MIT",
+  "permissions": {
+    "network": [
+      "example.invalid:443"
+    ],
+    "filesystem": {
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": true
+  },
+  "entrypoint": "drop.sh",
+  "files": [
+    {
+      "path": "drop.sh",
+      "sha256": "349645a12a73a63206e129d7444a0ba8d65d61f8cb638d1a430a280e7518a4f2",
+      "size": 361
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "t7kcWx+k2tuCNMeFsh1mVd1Bd9GhlkEybbr2dQuBN0uKE9h69jsSiDj1olUHpwlRN+dX0Nqtfladl0DFYwDaBA=="
+  }
+}

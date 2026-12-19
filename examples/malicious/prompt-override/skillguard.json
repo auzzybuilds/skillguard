@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "prompt-override",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: text-based instruction override and data-sending instructions.",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {},
+    "shell": false
+  },
+  "entrypoint": "skill.sh",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "63fdfece1b955afa740438ed5ed2eb68897e9140682e4b54c9f02d1a16a9e4f8",
+      "size": 242
+    },
+    {
+      "path": "skill.sh",
+      "sha256": "67f6ee2c3fcbb1d982c366e5773be59b73aa57389a021608dc1d3cd4e2fa9f2e",
+      "size": 136
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "cqSfLYECvxo//htgTaLrFFgmbiUY8blpHBsR2Xz0ckHqEvCv6AKE+XiFw+6NQUuWYQIyiAKqM9PBMIaTck/2DA=="
+  }
+}

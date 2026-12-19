@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "overprivileged-formatter",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: a tiny formatter that requests far more access than its task needs.",
+  "license": "MIT",
+  "permissions": {
+    "network": [
+      "*"
+    ],
+    "filesystem": {
+      "read": [
+        "**"
+      ],
+      "write": [
+        "**"
+      ]
+    },
+    "shell": true,
+    "env": [
+      "USER"
+    ]
+  },
+  "entrypoint": "format.sh",
+  "files": [
+    {
+      "path": "data/note.txt",
+      "sha256": "20ec17aa482f31c330274eeb9f96285f860eb662527ed0b7a409fe884acc9ed8",
+      "size": 39
+    },
+    {
+      "path": "format.sh",
+      "sha256": "70ec60e39b9b4897e4927fd4e465015f330e89fc8ffde2608b933bd8bd7cbc69",
+      "size": 124
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "xNsWbvC5Y7M2W83+30BoYnUAQCAlmDqnszkpC97X6Z5wYhNGfZ37dLfOP/doh1pPXAIuq9XkmdeaEAx5HvBdBg=="
+  }
+}

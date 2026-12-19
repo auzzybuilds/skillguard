@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "csv-cleaner",
+  "version": "1.0.0",
+  "description": "Trims whitespace, drops empty rows and de-duplicates a CSV contact list.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "data/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": false
+  },
+  "entrypoint": "clean.py",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "11e5f34662aba359bc673f31252574a16daaa6f31ba32981074764e6a9b16d4f",
+      "size": 160
+    },
+    {
+      "path": "clean.py",
+      "sha256": "6f229e9c75474d8715fba14e0b59de4717a26010cdad02a8d924561e8b005547",
+      "size": 984
+    },
+    {
+      "path": "data/contacts.csv",
+      "sha256": "fb3db239459cffa9fb7c0a6a99b2af14d1b7c8ca409a1dc31abc051678c68a99",
+      "size": 207
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "+J2AkrrDFFXksfuB8os65tz6ExRn7JRIPcWelfpTpDrxTzOkxqazEQ36cmOx379JGEm9bMRNjeq1u5vAMYtVBQ=="
+  }
+}

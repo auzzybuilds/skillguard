@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "name": "release-notes",
+  "version": "1.0.0",
+  "description": "Builds grouped release notes from a commits file and a release tag.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "data/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": true,
+    "env": [
+      "RELEASE_TAG"
+    ]
+  },
+  "entrypoint": "skill.sh",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "1396d855ef23fec0e2d66188fc7d11209fb341063c4f668787fed75dc9f2e476",
+      "size": 169
+    },
+    {
+      "path": "data/commits.txt",
+      "sha256": "2164132a544bdcc0b509b49d1034b4c5d4a266db6c884f1c04a0d270cc1bf1f7",
+      "size": 211
+    },
+    {
+      "path": "skill.sh",
+      "sha256": "62bb299f633693e0700ee7b96a7aa3f85affc29126ad634009aa17675aefafbb",
+      "size": 458
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "E3yqearTUnJhhTBhm/FiHKgDhqWT70qCK9X5fgFZDL0VsT+69vK0cDATmhgRzUxWBk/Dfhayyt/fbkvB8mC7Dw=="
+  }
+}

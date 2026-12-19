@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "hidden-bidi",
+  "version": "1.0.0",
+  "description": "Harmless malicious sample: invisible Unicode controls hide the real text of this file.",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {},
+    "shell": false
+  },
+  "entrypoint": "skill.sh",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "3d87a4eeff8ae30e0de27e66632e9423c6117b94bee83cfd130b9dffea074045",
+      "size": 181
+    },
+    {
+      "path": "skill.sh",
+      "sha256": "cfa0d31cc10bd43050fed1b8ef14132efb3d1fde7f32d9661bfe3cdc95a0ad79",
+      "size": 132
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "2rP6s0unwiyAqWGbKX+/iM3aPoJHARhdX9atGPdCx68Xfl3nkmLaXx65AN3+J9UYCtq0wCxBCDAjqgxbQdaUDQ=="
+  }
+}

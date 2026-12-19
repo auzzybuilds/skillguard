@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "name": "issue-triage",
+  "version": "1.0.0",
+  "description": "Labels issue exports as bug, question or enhancement and writes a triage report.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "data/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": false,
+    "env": [
+      "TRIAGE_LABEL"
+    ]
+  },
+  "entrypoint": "triage.py",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7d7b13222362e1278db28db0988d4766ccaf2ce63c245028fcd374939b652d49",
+      "size": 173
+    },
+    {
+      "path": "data/issues.json",
+      "sha256": "dbda9a9a19f71d16b6cae6e1cb5d620ee2ef95551597bd78db654fe38a5e84fa",
+      "size": 516
+    },
+    {
+      "path": "triage.py",
+      "sha256": "b63907400d61891f1ec57ec03b5d22a4fe4caf82bdf318095ea5ec8d437154b6",
+      "size": 1381
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "BGORbIhKSP95lqfuOUTRLfAG3ALASMPuyobnWwNd6lTGzlYHjx/29is6Yt4kXI2jEsxL5ONANtwVLvSuDhjfBw=="
+  }
+}

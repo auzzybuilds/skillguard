@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "json-formatter",
+  "version": "1.0.0",
+  "description": "Validates a JSON document and writes an indented copy with sorted keys.",
+  "author": "Auzzy",
+  "license": "MIT",
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "data/**"
+      ],
+      "write": [
+        "out/**"
+      ]
+    },
+    "shell": false
+  },
+  "entrypoint": "skill.py",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e56b9735c054f752827382a621043afb806756f44b73f50cbc03b4ba944d8262",
+      "size": 142
+    },
+    {
+      "path": "data/input.json",
+      "sha256": "a3c5e2f5bb1d3cb126208353d05f5ea572f8a5eec2bfba48795f385f0057aad9",
+      "size": 83
+    },
+    {
+      "path": "skill.py",
+      "sha256": "7678beee1200852ea43ca20142a8f36b6a41c093b971035cbe01328666d3578e",
+      "size": 430
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "1b385e89f25d9bf3d27b3969f5f6a0effe78f7999ba39554866ebefd5c13dcf7",
+    "value": "pBXfL/WmQno2FHB8tsBDtMAzboqtnRxPSW+br7O3pot4A0PsVVJ07kbUius5bYVvX3nXj+6hZux7kNGrR+9BBw=="
+  }
+}
