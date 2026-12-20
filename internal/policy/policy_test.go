@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/manifest"
 )
 
 func testManifest(name string, perms manifest.Permissions) *manifest.Manifest {

@@ -13,15 +13,15 @@ import (
 	"strings"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/bundle"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/policy"
-	"github.com/auzzybuilds/skillguard/internal/runner"
-	"github.com/auzzybuilds/skillguard/internal/scanner"
-	"github.com/auzzybuilds/skillguard/internal/semver"
-	"github.com/auzzybuilds/skillguard/internal/signing"
-	"github.com/auzzybuilds/skillguard/internal/skillfs"
-	"github.com/auzzybuilds/skillguard/internal/store"
+	"github.com/verkstaddev/skillguard/internal/bundle"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/policy"
+	"github.com/verkstaddev/skillguard/internal/runner"
+	"github.com/verkstaddev/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/semver"
+	"github.com/verkstaddev/skillguard/internal/signing"
+	"github.com/verkstaddev/skillguard/internal/skillfs"
+	"github.com/verkstaddev/skillguard/internal/store"
 )
 
 // ---- install ----

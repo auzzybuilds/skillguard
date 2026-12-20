@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/scanner"
 )
 
 func hasRule(res scanner.Result, rule string) bool {

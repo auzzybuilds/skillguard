@@ -15,11 +15,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/bundle"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/server"
-	"github.com/auzzybuilds/skillguard/internal/signing"
-	"github.com/auzzybuilds/skillguard/internal/store"
+	"github.com/verkstaddev/skillguard/internal/bundle"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/server"
+	"github.com/verkstaddev/skillguard/internal/signing"
+	"github.com/verkstaddev/skillguard/internal/store"
 )
 
 const testAdminToken = "test-admin-token-0123456789abcdef"

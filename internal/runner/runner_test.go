@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/manifest"
 )
 
 // writeTestSkill creates a minimal local skill directory with one file (the

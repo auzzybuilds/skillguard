@@ -5,8 +5,8 @@ package main
 import (
 	"os"
 
-	"github.com/auzzybuilds/skillguard/internal/cli"
-	"github.com/auzzybuilds/skillguard/internal/runner"
+	"github.com/verkstaddev/skillguard/internal/cli"
+	"github.com/verkstaddev/skillguard/internal/runner"
 )
 
 // version is set at build time with -ldflags "-X main.version=v1.2.3".

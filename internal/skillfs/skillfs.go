@@ -13,8 +13,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/auzzybuilds/skillguard/internal/glob"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/glob"
+	"github.com/verkstaddev/skillguard/internal/manifest"
 )
 
 // defaultIgnores are always excluded from a skill payload.

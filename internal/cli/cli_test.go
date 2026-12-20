@@ -9,13 +9,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/auzzybuilds/skillguard/internal/cli"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/policy"
-	"github.com/auzzybuilds/skillguard/internal/runner"
-	"github.com/auzzybuilds/skillguard/internal/scanner"
-	"github.com/auzzybuilds/skillguard/internal/server"
-	"github.com/auzzybuilds/skillguard/internal/store"
+	"github.com/verkstaddev/skillguard/internal/cli"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/policy"
+	"github.com/verkstaddev/skillguard/internal/runner"
+	"github.com/verkstaddev/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/server"
+	"github.com/verkstaddev/skillguard/internal/store"
 )
 
 const cliTestToken = "cli-test-admin-token-0123456789abcdef"

@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/manifest"
 )
 
 func testFiles() map[string][]byte {

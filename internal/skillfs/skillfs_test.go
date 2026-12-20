@@ -8,7 +8,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/manifest"
 )
 
 func writeTree(t *testing.T, root string, files map[string]string) {

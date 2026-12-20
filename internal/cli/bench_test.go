@@ -9,9 +9,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/auzzybuilds/skillguard/internal/cli"
-	"github.com/auzzybuilds/skillguard/internal/server"
-	"github.com/auzzybuilds/skillguard/internal/store"
+	"github.com/verkstaddev/skillguard/internal/cli"
+	"github.com/verkstaddev/skillguard/internal/server"
+	"github.com/verkstaddev/skillguard/internal/store"
 )
 
 func newBenchApp(b *testing.B, serverURL, dir string) *cli.App {

@@ -18,7 +18,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/manifest"
 )
 
 const (

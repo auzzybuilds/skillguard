@@ -18,8 +18,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/auzzybuilds/skillguard/internal/glob"
-	"github.com/auzzybuilds/skillguard/internal/semver"
+	"github.com/verkstaddev/skillguard/internal/glob"
+	"github.com/verkstaddev/skillguard/internal/semver"
 )
 
 const (

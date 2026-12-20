@@ -13,9 +13,9 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/auzzybuilds/skillguard/internal/glob"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/skillfs"
+	"github.com/verkstaddev/skillguard/internal/glob"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/skillfs"
 )
 
 // Version identifies the scanner rule set.

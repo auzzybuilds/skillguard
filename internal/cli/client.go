@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/scanner"
-	"github.com/auzzybuilds/skillguard/internal/signing"
-	"github.com/auzzybuilds/skillguard/internal/store"
+	"github.com/verkstaddev/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/signing"
+	"github.com/verkstaddev/skillguard/internal/store"
 )
 
 // apiClient is a small typed client for the SkillGuard HTTP API.

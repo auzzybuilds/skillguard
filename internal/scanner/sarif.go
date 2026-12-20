@@ -121,7 +121,7 @@ func SARIF(res Result) ([]byte, error) {
 			ShortDescription: sarifMessage{Text: f.Title},
 			FullDescription:  sarifMessage{Text: f.Message},
 			Help:             sarifMessage{Text: remediationOr(f)},
-			HelpURI:          "https://github.com/auzzybuilds/skillguard/blob/main/docs/SCANNER.md",
+			HelpURI:          "https://github.com/verkstaddev/skillguard/blob/main/docs/SCANNER.md",
 			DefaultConfig:    sarifRuleDefault{Level: sarifLevel(f.Severity)},
 			Properties: map[string]any{
 				"category":   f.Category,
@@ -199,7 +199,7 @@ func SARIF(res Result) ([]byte, error) {
 			Tool: sarifTool{Driver: sarifDriver{
 				Name:           "SkillGuard",
 				Version:        res.ScannerVersion,
-				InformationURI: "https://github.com/auzzybuilds/skillguard",
+				InformationURI: "https://github.com/verkstaddev/skillguard",
 				Rules:          rules,
 			}},
 			Results: results,

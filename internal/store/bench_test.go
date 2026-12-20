@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/scanner"
-	"github.com/auzzybuilds/skillguard/internal/signing"
-	"github.com/auzzybuilds/skillguard/internal/store"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/signing"
+	"github.com/verkstaddev/skillguard/internal/store"
 )
 
 func benchKey(b *testing.B) *signing.Key {

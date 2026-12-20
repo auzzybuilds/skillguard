@@ -1,6 +1,6 @@
 # SkillGuard
 
-[![CI](https://github.com/auzzybuilds/skillguard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/auzzybuilds/skillguard/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/skillguard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/verkstaddev/skillguard/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.26%2B-00ADD8?logo=go&logoColor=white)](go.mod)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Single binary](https://img.shields.io/badge/deploy-single%20static%20binary-success)](Dockerfile)
@@ -44,7 +44,7 @@ Agent skills are spreading fast, but most of them are just folders of text and s
 Requirements: Linux (for the full sandbox), Go 1.26 or newer, `bash`, `curl`. `python3` and `node` are optional and only needed for Python or JavaScript example skills. The quick start uses only shell skills.
 
 ```bash
-git clone https://github.com/auzzybuilds/skillguard.git
+git clone https://github.com/verkstaddev/skillguard.git
 cd skillguard
 ./scripts/quickstart.sh
 ```

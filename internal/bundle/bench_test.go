@@ -4,9 +4,9 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/auzzybuilds/skillguard/internal/bundle"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/signing"
+	"github.com/verkstaddev/skillguard/internal/bundle"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/signing"
 )
 
 func benchFixture(b *testing.B) (*manifest.Manifest, map[string][]byte) {

@@ -1,4 +1,4 @@
-module github.com/auzzybuilds/skillguard
+module github.com/verkstaddev/skillguard
 
 go 1.26.0
 

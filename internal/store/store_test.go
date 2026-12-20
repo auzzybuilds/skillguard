@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/skillguard/internal/bundle"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/scanner"
-	"github.com/auzzybuilds/skillguard/internal/signing"
+	"github.com/verkstaddev/skillguard/internal/bundle"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/signing"
 )
 
 func testKey(t *testing.T, publisher string) *signing.Key {

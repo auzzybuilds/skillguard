@@ -12,9 +12,9 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/auzzybuilds/skillguard/internal/glob"
-	"github.com/auzzybuilds/skillguard/internal/manifest"
-	"github.com/auzzybuilds/skillguard/internal/scanner"
+	"github.com/verkstaddev/skillguard/internal/glob"
+	"github.com/verkstaddev/skillguard/internal/manifest"
+	"github.com/verkstaddev/skillguard/internal/scanner"
 )
 
 // Version of the policy file format.
